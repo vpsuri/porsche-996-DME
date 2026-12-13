@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "porsche-996-diagnostic-studio-lite"
+version = "0.3.1"
+description = "Read-only ME7.2 desktop diagnostics"
+requires-python = ">=3.11"
+dependencies = ["pyserial>=3.5"]
+
+[project.optional-dependencies]
+desktop = ["PySide6-Essentials>=6.8,<7"]
+build = ["PySide6-Essentials>=6.8,<7", "pyinstaller>=6,<7"]
+
+[tool.setuptools.package-data]
+diagnostic_studio = ["resources/*.json", "resources/*.svg"]
