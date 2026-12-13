@@ -1,4 +1,4 @@
-# 996 Diagnostic Studio: ME7.2 forum package
+# 996 Diagnostic Studio: ME7.2
 
 This folder has a Windows program, the Python source for that program, and
 ME7.2 engine mappings.
